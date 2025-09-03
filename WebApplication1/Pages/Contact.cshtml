@@ -1,0 +1,14 @@
+﻿@page
+@model WebApplication1.Pages.ContactModel
+@{
+}
+<form method="post">
+	<h2>Name:</h2>
+	<input type="text" name="Name" value="@Model.Name" />
+	<button type="submit">Send</button>
+</form>
+@if(!string.IsNullOrEmpty(Model.Name))
+{
+	<p>@Model.HiName</p>     
+}
+

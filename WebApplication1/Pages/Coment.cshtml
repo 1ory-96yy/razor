@@ -1,0 +1,13 @@
+﻿@page
+@model WebApplication1.Pages.ComentModel
+@{
+}
+<form method="post">
+	<h2>Coment</h2>
+	<input type="text" asp-for="Coment" />
+	<button type="submit">Send</button>
+</form>
+@if (ViewData["com"]!= null)
+{
+	<p>Your coment: @ViewData["com"]</p>
+}
