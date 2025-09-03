@@ -1,0 +1,14 @@
+﻿@page
+@model WebApplication1.Pages.TempModel
+@{
+}
+<form method="post">
+	<h2>Конвертуй температуру з цельсія в фаренгейт:</h2>
+	<p>Цельсій: <input type="text" name="Celsij" value="@Model.Celsij" /></p>
+	<button type="submit">Конвертувати</button>
+</form>
+
+@if (Model.Farengejt != null)
+{
+	<p>Фаренгейт: @Model.Farengejt</p>
+}

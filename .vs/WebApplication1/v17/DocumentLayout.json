@@ -1,0 +1,192 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Razer\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\poszta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\poszta.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\temp.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\temp.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\ctime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\ctime.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\cytaty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\cytaty.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\cytaty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\cytaty.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\poszta.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\poszta.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\randomnum.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\randomnum.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\temp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\temp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\ctime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\ctime.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|d:\\razer\\webapplication1\\webapplication1\\pages\\randomnum.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29B24B5F-D095-4B0C-8D88-AD65A203EA29}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\pages\\randomnum.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "poszta.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\poszta.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\poszta.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\poszta.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\poszta.cshtml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T16:32:18.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "poszta.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\poszta.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\poszta.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\poszta.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\poszta.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T17:50:32.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cytaty.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Cytaty.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Cytaty.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Cytaty.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Cytaty.cshtml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:46:26.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cytaty.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Cytaty.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Cytaty.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Cytaty.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Cytaty.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T17:23:18.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Temp.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Temp.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Temp.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Temp.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\Temp.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:11:23.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Temp.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Temp.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\Temp.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\Temp.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\Temp.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T17:11:16.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RandomNum.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\RandomNum.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\RandomNum.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\RandomNum.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\RandomNum.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:09:21.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RandomNum.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\RandomNum.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\RandomNum.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\RandomNum.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\RandomNum.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T17:09:14.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CTime.cshtml.cs",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\CTime.cshtml.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\CTime.cshtml.cs",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\CTime.cshtml.cs",
+              "RelativeToolTip": "WebApplication1\\Pages\\CTime.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:02:12.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CTime.cshtml",
+              "DocumentMoniker": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\CTime.cshtml",
+              "RelativeDocumentMoniker": "WebApplication1\\Pages\\CTime.cshtml",
+              "ToolTip": "D:\\Razer\\WebApplication1\\WebApplication1\\Pages\\CTime.cshtml",
+              "RelativeToolTip": "WebApplication1\\Pages\\CTime.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T17:02:05.362Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

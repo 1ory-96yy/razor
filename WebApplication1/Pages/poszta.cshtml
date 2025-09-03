@@ -1,0 +1,17 @@
+﻿@page
+@model WebApplication1.Pages.posztaModel
+@{
+}
+<form method="post">
+	<h2>Name:</h2>
+	<input type="text" name="Name" value="@Model.Name" />
+	<h2>Email:</h2>
+	<input type="text" />
+	<h2>Text:</h2>
+	<input type="text"/>
+	<button type="submit">Send</button>
+</form>
+@if (!string.IsNullOrEmpty(Model.Name))
+{
+	<p>hi @Model.Name ! Your massage was sended</p>     
+}
