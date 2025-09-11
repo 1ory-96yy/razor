@@ -28,3 +28,9 @@ D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\WebApplication1.pdb
 D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\WebApplication1.genruntimeconfig.cache
 D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\ref\WebApplication1.dll
 D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\WebApplication1.sourcelink.json
+D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\scopedcss\Pages\Shared\_AdminLayout.cshtml.rz.scp.css
+D:\Razer\WebApplication1\WebApplication1\obj\Debug\net8.0\scopedcss\Pages\Shared\_AdminSidebar.cshtml.rz.scp.css

@@ -1,0 +1,11 @@
+@model IEnumerable<WebApplication1.Pages.Shared.NotificationMessage>
+
+@if (Model != null && Model.Any())
+{
+    foreach (var msg in Model)
+    {
+        <div class="notification @msg.Type.ToString().ToLower()">
+            @msg.Text
+        </div>
+    }
+}

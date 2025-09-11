@@ -1,0 +1,11 @@
+﻿@using WebApplication1.Resources
+@inject Microsoft.Extensions.Localization.IStringLocalizer<SharedResource> Localizer
+
+<nav>
+    <ul>
+        <li><a href="/">@Localizer["Home"]</a></li>
+        <li><a href="/Profile">@Localizer["Profile"]</a></li>
+        <li><a href="/Users">@Localizer["Users"]</a></li>
+    </ul>
+</nav>
+<button id="lang-switch">Змінити мову</button>
