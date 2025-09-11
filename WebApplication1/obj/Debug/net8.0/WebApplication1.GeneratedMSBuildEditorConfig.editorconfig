@@ -52,6 +52,26 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/Razer/WebApplication1/WebApplication1/Pages/Module3/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9kdWxlM1xDb250YWN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Razer/WebApplication1/WebApplication1/Pages/Module3/Newsletter.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9kdWxlM1xOZXdzbGV0dGVyLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Razer/WebApplication1/WebApplication1/Pages/Module3/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9kdWxlM1xSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Razer/WebApplication1/WebApplication1/Pages/Module3/Success.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9kdWxlM1xTdWNjZXNzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Razer/WebApplication1/WebApplication1/Pages/Module3/ThankYou.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTW9kdWxlM1xUaGFua1lvdS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/Razer/WebApplication1/WebApplication1/Pages/poszta.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXNccG9zenRhLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 

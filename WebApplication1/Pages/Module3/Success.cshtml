@@ -1,0 +1,16 @@
+﻿@page
+@model WebApplication1.Pages.Module3.SuccessModel
+@{
+    ViewData["Title"] = "Успішно!";
+}
+
+<h2>Успіх!</h2>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success">@TempData["SuccessMessage"]</div>
+}
+else
+{
+    <p>Операція завершена успішно.</p>
+}
